@@ -1,0 +1,168 @@
+#root {
+  padding-top: 30px;
+  font-weight: normal;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  margin: 0 auto;
+  width: 800px;
+  box-sizing: content-box;
+  height: 80vh;
+  border-radius: 1px solid black;
+}
+
+.add-ticket {
+  font-size: 18px;
+  width: 200px;
+  height: 50px;
+  border: 1px solid black;
+  border-radius: 20px;
+  background-color: #fff;
+  margin-bottom: 30px;
+}
+
+.tickets-container {
+  padding: 5px 0 5px 0;
+  background-color: #fff;
+  border: 1px solid black;
+  height: 80vh;
+  width: 100%;
+}
+
+.ticket {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  width: 100%;
+  min-height: 35px;
+  border-bottom: 1px solid black;
+}
+
+.ticketFirst {
+  padding-left: 10px;
+  width: 70%;
+  display: flex;
+  align-items: center;
+}
+
+.name-container {
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.ticket-delete,
+.ticket-edit {
+  width: 25px;
+  height: 25px;
+  padding: 0;
+  border: 1px solid black;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 10px;
+}
+
+.ticket-edit {
+  font-size: 14px;
+}
+
+.ticket-status {
+  display: none;
+}
+
+.ticketFirst span {
+  width: 18px;
+  height: 18px;
+  border: 1px solid #333;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  position: relative;
+}
+
+.ticket-status:checked + span::after {
+  content: '✔';
+  position: absolute;
+  top: -3px;
+  left: 3px;
+  font-size: 16px;
+}
+
+.ticket-name {
+  top: 10px;
+  font-size: 18px;
+  margin-left: 30px;
+}
+
+.ticketSecond {
+  margin-right: 10px;
+  width: 30%;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.modal-remove,
+.modal-edit,
+.modal-create {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  width: 300px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 6px;
+  min-width: 260px;
+  text-align: center;
+}
+
+.modal-buttons {
+  background: white;
+  color: black;
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-cancel,
+.btn-confirm {
+  border-radius: 8px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  height: 25px;
+}
+
+.form-content {
+  display: flex;
+  gap: 5px;
+  flex-direction: column;
+  align-items: start;
+}
+
+.form-content input {
+  width: 100%;
+}
+
+.ticket-description {
+  display: none;
+}
+
+.ticket-description.visible {
+  display: block;
+}
